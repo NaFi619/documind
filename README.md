@@ -75,3 +75,5 @@ Embeddings and search run locally. Your question and the retrieved text are sent
 - Better handling of long conversations
 - Automated tests
 # documind
+Link of the website
+https://documind-dzvkxrq8t83zxuwppjjhfy.streamlit.app/
