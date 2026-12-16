@@ -74,3 +74,4 @@ Embeddings and search run locally. Your question and the retrieved text are sent
 - Saving the index to disk
 - Better handling of long conversations
 - Automated tests
+# documind
