@@ -1,0 +1,7 @@
+streamlit
+google-genai>=1.0,<3.0
+sentence-transformers
+faiss-cpu
+numpy
+PyMuPDF
+python-dotenv
